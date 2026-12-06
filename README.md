@@ -1,6 +1,6 @@
-<img width="1072" height="577" alt="Screenshot 2026-12-06 211455" src="https://github.com/user-attachments/assets/64555b66-35ac-434f-acfc-4bafc93f3198" /># Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+Ex.-No.-8.-PROTOTYPE-PART-MODEL-DESIGN-IN-3D-PRINTER
+### DATE: 01-12-2026
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
